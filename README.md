@@ -1,1 +1,1 @@
-# fsvc.fschoolvovinamclubhoalac.
+# fsvc.fschoolvovinamclubhoalac.com
